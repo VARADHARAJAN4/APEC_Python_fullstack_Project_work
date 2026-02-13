@@ -1,0 +1,14 @@
+Head - title part of the browser window - showing the title of the brower tag
+    <head></Head>
+
+Header - top part of the web page - Layout purpose
+    <Header></Header>
+    
+Heading - title of the content(paragraph....)
+All heading tags are showing the content with bold only
+    <h1>    </h1> - Highest Size
+    <h2>    </h2>
+    <h3>    </h3>
+    <h4>    </h4>
+    <h5>    </h5>
+    <h6>    </h6> - Lowest Size

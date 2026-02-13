@@ -1,0 +1,9 @@
+CasCading Style Sheets (CSS)
+Three ways we can connect the HTML and CSS
+    1. Inline CSS - Within tag we can call CSS (style attribute)
+    2. Internal or Embedded CSS - within file call CSS(<Style></style>)
+    3. External CSS -
+
+    Selector concept
+        - we are going to apply the css into perticular HTML element
+        types of Selector - Element Selector, Id, Class, Group and Universal 

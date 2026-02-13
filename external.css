@@ -1,0 +1,14 @@
+ h1{
+        color:rgb(4, 84, 131);
+    }
+    #a123,h6{
+        color: rgb(34, 106, 130);
+        text-shadow: 5px 5px 5px rgba(0,0,0,0.3);
+    }
+    .b123{
+        border: 2mm solid rgb(255, 0, 0);
+        color:rgb(219, 46, 138);
+    }
+    *{
+        color: rgb(86, 66, 66);
+    }
